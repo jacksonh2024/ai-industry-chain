@@ -1,0 +1,62 @@
+======================================
+     AI产业链分析平台 - GitHub上传指南
+======================================
+
+您的代码已经准备好上传到GitHub！请按以下步骤操作：
+
+📋 步骤1：创建GitHub仓库
+--------------------------
+1. 打开浏览器访问: https://github.com
+2. 登录您的GitHub账号
+3. 点击右上角的 "+" 按钮
+4. 选择 "New repository"
+5. 填写信息：
+   - Repository name: ai-industry-chain
+   - Description: AI产业链分析平台 - 深度追踪AI产业生态与企业动态
+   - Visibility: 选择 Public（公开）或 Private（私有）
+6. 重要：不要勾选任何初始化选项！
+   - 不要勾选 "Add a README file"
+   - 不要勾选 "Add .gitignore"
+   - 不要勾选 "Choose a license"
+7. 点击 "Create repository"
+
+📋 步骤2：获取仓库地址
+--------------------------
+创建完成后，GitHub会显示仓库页面，复制页面顶部的仓库地址：
+例如: https://github.com/YOUR_USERNAME/ai-industry-chain.git
+
+📋 步骤3：推送代码到GitHub
+--------------------------
+在命令行中执行以下命令（将仓库地址替换为您自己的）：
+
+git remote set-url origin https://github.com/YOUR_USERNAME/ai-industry-chain.git
+git push -u origin master
+
+或者如果您使用的是main分支：
+git push -u origin main
+
+📋 步骤4：验证上传
+--------------------------
+推送完成后，刷新GitHub页面，您应该能看到所有文件：
+- index.html (主页)
+- industry.html (产业页面)
+- company.html (企业页面)
+- styles.css (样式文件)
+- 各种JavaScript文件
+- README.md (文档)
+
+🎯 您的GitHub仓库现在包含：
+✅ 完整的AI产业链分析网站
+✅ 现代化响应式设计
+✅ 企业数据和图表
+✅ 详细的README文档
+✅ 使用说明和快速开始指南
+
+💡 提示：
+- 如果推送失败，可能是因为GitHub要求使用SSH密钥或个人访问令牌
+- 确保仓库地址正确（包含您的用户名）
+- 如果遇到问题，可以告诉我具体的错误信息
+
+======================================
+     祝您的项目在GitHub上大放异彩！
+======================================
