@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI产业链分析平台</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>AI产业链分析平台</h1>
+                <div class="nav-links">
+                    <a href="#overview" class="active">产业链全景</a>
+                    <a href="#industries">产业分析</a>
+                    <a href="#companies">企业追踪</a>
+                    <a href="#reports">研报中心</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="overview" class="hero-section">
+            <div class="container">
+                <h2>AI产业链全景图</h2>
+                <p class="subtitle">深度追踪AI产业生态，洞察企业发展动态</p>
+
+                <div class="chain-diagram">
+                    <div class="chain-row">
+                        <div class="chain-node upstream" onclick="navigateToIndustry('上游')">
+                            <h3>上游产业</h3>
+                            <div class="sub-nodes">
+                                <div class="sub-node" onclick="navigateToIndustry('芯片')">芯片</div>
+                                <div class="sub-node" onclick="navigateToIndustry('算法')">算法</div>
+                                <div class="sub-node" onclick="navigateToIndustry('数据')">数据</div>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="chain-node midstream" onclick="navigateToIndustry('中游')">
+                            <h3>中游产业</h3>
+                            <div class="sub-nodes">
+                                <div class="sub-node" onclick="navigateToIndustry('硬件')">硬件</div>
+                                <div class="sub-node" onclick="navigateToIndustry('软件')">软件</div>
+                                <div class="sub-node" onclick="navigateToIndustry('平台')">平台</div>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="chain-node downstream" onclick="navigateToIndustry('下游')">
+                            <h3>下游产业</h3>
+                            <div class="sub-nodes">
+                                <div class="sub-node" onclick="navigateToIndustry('应用')">应用</div>
+                                <div class="sub-node" onclick="navigateToIndustry('服务')">服务</div>
+                                <div class="sub-node" onclick="navigateToIndustry('集成')">集成</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="key-industries" class="section">
+            <div class="container">
+                <h2>重点产业领域</h2>
+                <div class="industries-grid">
+                    <div class="industry-card" onclick="navigateToIndustry('芯片')">
+                        <div class="industry-icon">🖥️</div>
+                        <h3>芯片产业</h3>
+                        <p>AI计算核心，GPU/TPU等专用芯片</p>
+                        <div class="industry-stats">
+                            <span class="stat">市场规模：$5000亿+</span>
+                            <span class="stat">增长率：25%</span>
+                        </div>
+                    </div>
+                    <div class="industry-card" onclick="navigateToIndustry('大模型')">
+                        <div class="industry-icon">🤖</div>
+                        <h3>大模型</h3>
+                        <p>GPT、BERT等基础模型与应用</p>
+                        <div class="industry-stats">
+                            <span class="stat">市场规模：$3000亿+</span>
+                            <span class="stat">增长率：40%</span>
+                        </div>
+                    </div>
+                    <div class="industry-card" onclick="navigateToIndustry('自动驾驶')">
+                        <div class="industry-icon">🚗</div>
+                        <h3>自动驾驶</h3>
+                        <p>L4/L5级自动驾驶解决方案</p>
+                        <div class="industry-stats">
+                            <span class="stat">市场规模：$2000亿+</span>
+                            <span class="stat">增长率：30%</span>
+                        </div>
+                    </div>
+                    <div class="industry-card" onclick="navigateToIndustry('机器人')">
+                        <div class="industry-icon">🤖</div>
+                        <h3>机器人</h3>
+                        <p>工业机器人、服务机器人</p>
+                        <div class="industry-stats">
+                            <span class="stat">市场规模：$1500亿+</span>
+                            <span class="stat">增长率：20%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured-companies" class="section">
+            <div class="container">
+                <h2>重点企业追踪</h2>
+                <div class="companies-grid">
+                    <div class="company-card" onclick="navigateToCompany('nvidia')">
+                        <div class="company-logo">NVDA</div>
+                        <h3>英伟达 (NVIDIA)</h3>
+                        <p class="company-desc">全球领先的GPU和AI芯片制造商</p>
+                        <div class="company-metrics">
+                            <div class="metric">
+                                <span class="value">$3.5T</span>
+                                <span class="label">市值</span>
+                            </div>
+                            <div class="metric">
+                                <span class="value">+150%</span>
+                                <span class="label">年增长</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="company-card" onclick="navigateToCompany('openai')">
+                        <div class="company-logo">OpenAI</div>
+                        <h3>OpenAI</h3>
+                        <p class="company-desc">领先的AI大模型和生成式AI公司</p>
+                        <div class="company-metrics">
+                            <div class="metric">
+                                <span class="value">$800亿</span>
+                                <span class="label">估值</span>
+                            </div>
+                            <div class="metric">
+                                <span class="value">GPT-4</span>
+                                <span class="label">旗舰产品</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="company-card" onclick="navigateToCompany('tesla')">
+                        <div class="company-logo">TSLA</div>
+                        <h3>特斯拉 (Tesla)</h3>
+                        <p class="company-desc">电动汽车和自动驾驶技术领导者</p>
+                        <div class="company-metrics">
+                            <div class="metric">
+                                <span class="value">$6000亿</span>
+                                <span class="label">市值</span>
+                            </div>
+                            <div class="metric">
+                                <span class="value">FSD v12</span>
+                                <span class="label">自动驾驶</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AI产业链分析平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

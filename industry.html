@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产业详情 - AI产业链分析平台</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>AI产业链分析平台</h1>
+                <div class="nav-links">
+                    <a href="index.html">产业链全景</a>
+                    <a href="#industries" class="active">产业分析</a>
+                    <a href="#companies">企业追踪</a>
+                    <a href="#reports">研报中心</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="industry-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">首页</a> > <span id="industry-name">产业详情</span>
+                </div>
+                <h1 id="industry-title">产业详情</h1>
+                <p id="industry-description">产业描述</p>
+                <div class="industry-stats">
+                    <div class="stat-card">
+                        <h3 id="market-size">$0</h3>
+                        <p>市场规模</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="growth-rate">0%</h3>
+                        <p>增长率</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>产业趋势分析</h2>
+                <div class="trends-grid" id="trends-container">
+                    <!-- 趋势内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>重点企业</h2>
+                <div class="companies-grid" id="companies-container">
+                    <!-- 企业卡片将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>市场数据图表</h2>
+                <div class="chart-container">
+                    <canvas id="marketChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>产业新闻</h2>
+                <div class="news-grid" id="news-container">
+                    <!-- 新闻内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AI产业链分析平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="industry.js"></script>
+</body>
+</html>

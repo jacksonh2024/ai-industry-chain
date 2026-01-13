@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>企业详情 - AI产业链分析平台</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>AI产业链分析平台</h1>
+                <div class="nav-links">
+                    <a href="index.html">产业链全景</a>
+                    <a href="industry.html">产业分析</a>
+                    <a href="#companies" class="active">企业追踪</a>
+                    <a href="#reports">研报中心</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="company-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">首页</a> > <a href="industry.html">产业分析</a> > <span id="company-name">企业详情</span>
+                </div>
+                <div class="company-info">
+                    <div class="company-logo-large" id="company-logo">LOGO</div>
+                    <div class="company-details">
+                        <h1 id="company-title">企业名称</h1>
+                        <p id="company-description">企业描述</p>
+                        <div class="company-meta">
+                            <div class="meta-item">
+                                <span class="label">成立时间：</span>
+                                <span id="founded-year">N/A</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="label">总部：</span>
+                                <span id="headquarters">N/A</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="label">CEO：</span>
+                                <span id="ceo">N/A</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="label">员工人数：</span>
+                                <span id="employees">N/A</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>业务概况</h2>
+                <div class="business-grid" id="business-container">
+                    <!-- 业务内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>财务数据</h2>
+                <div class="financial-grid" id="financial-container">
+                    <!-- 财务数据将通过JavaScript动态加载 -->
+                </div>
+                <div class="chart-container">
+                    <canvas id="financialChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>战略方向</h2>
+                <div class="strategy-content">
+                    <p id="company-strategy">企业战略描述</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>最新动态</h2>
+                <div class="news-list" id="news-container">
+                    <!-- 新闻内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>创始人观点</h2>
+                <div class="quotes-grid" id="quotes-container">
+                    <!-- 名人名言将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AI产业链分析平台. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="company.js"></script>
+</body>
+</html>
